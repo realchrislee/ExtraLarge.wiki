@@ -1,1 +1,1 @@
-This is the component Heirarchy.
+This is the component Hierarchy.
