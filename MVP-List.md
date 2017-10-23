@@ -1,5 +1,4 @@
 # MVP List
-***
 
 ExtraLarge, a Medium clone, is an article application that allows user to publicly share full articles of text
 that can be viewed, liked and followed by other users.
