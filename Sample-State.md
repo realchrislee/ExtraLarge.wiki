@@ -7,7 +7,7 @@
             title: 'Best Article',
             story: 'This article is the best...',
             author_id: 1,
-            likes: 11, 4, 2,
+            liker_id: 11, 4, 2,
             comments: 1
           },
           2: {
@@ -15,7 +15,7 @@
             title: 'Anotha One',
             story: 'This is anotha article...',
             author_id: 2,
-            likes: 5, 1, 8,
+            liker_id: 5, 1, 8,
             comments: 2
           }
         }
