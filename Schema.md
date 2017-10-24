@@ -49,6 +49,8 @@
 | body | text | not null | 
 | story_id | integer | not null, indexed, foreign key | 
 | parent_id | integer | allow nil, indexed, foreign key | 
+| author_id | integer | not null, indexed, foreign key |
 
 * story_id references stories
 * parent_id references comments
+* author_id references users
