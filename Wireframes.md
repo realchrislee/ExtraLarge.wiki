@@ -7,5 +7,9 @@
 ***
 ## Story Page
 ![Story Page](https://github.com/realchrislee/extralarge/blob/master/docs/First_Full_Stack-5.jpg?raw=true)
+***
 ## Follows and Feed
 ![Follows and feed](https://github.com/realchrislee/extralarge/blob/master/docs/First_Full_Stack-6.jpg?raw=true)
+***
+## Story Form 
+![Story Form](https://github.com/realchrislee/extralarge/blob/master/docs/Story_Form.jpg?raw=true)
