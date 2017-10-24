@@ -17,7 +17,10 @@
 ## Frontend Routes
   * /login
   * /signup 
-  * /@username - user profile
+  * /@username - user profile - has a modal for followed authors
   * /new-story - create a story 
   * /me/stories/drafts - list of story drafts
-  * /me/stories/public - list of current_user published stories.
+  * /me/stories/public - list of current_user published stories also shows a list of published comments
+  * /p/:storyId/edit - edit already published story
+  * /stream/recommendation - Has a list of recommended articles from follows
+  * /@username/has-recommended - List of liked articles
