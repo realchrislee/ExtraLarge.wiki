@@ -26,11 +26,9 @@
 |column name | data type | details | 
 | --- | --- | --- | 
 | id | integer | not null, primary key | 
-| story_id | integer | not null, indexed, foreign key | 
 | follower_id | integer | not null, indexed, foreign key | 
 | followee_id | integer | not null, indexed, foreign key | 
 
-* story_id references stories
 * follower_id references users 
 * followee_id references users
 
