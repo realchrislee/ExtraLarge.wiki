@@ -16,6 +16,7 @@
 | id | integer | not null, primary key | 
 | title | string | not null, indexed | 
 | body | text | not null | 
+| description | string | allow nil |
 | author_id | integer | not null, indexed, foreign key | 
 | created_at | datetime | not null | 
 | updated_at | datetime | not null | 
